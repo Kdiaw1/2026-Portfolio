@@ -1,0 +1,57 @@
+"""
+Name: Khadidia Diaw
+Program: This program is a pizza ordering pizza
+Date: 7/15/2025
+Version 1.0
+"""
+
+# Input user inputs pizza size
+
+def total(size, toppings, quantity):
+    price = 0
+    if size == 1:
+        price = 12.00
+    elif size == 2:
+        price = 14.00
+    elif size == 3:
+        price = 16.00
+    pizza_cost =  (price + (1.5 * toppings)) * quantity
+    return pizza_cost
+def main():
+    print("Welcome to the Manny's Pizza!\n")
+    print("Choose what size pizza you'd like to order: \n "
+      "1. Small cheese pizza ($12.00)\n "
+      "2. Medium cheese pizza ($14.00)\n "
+      "3. Large cheese pizza ($16.00)\n ")
+    size = int(input( "What size would you like? (1, 2, or 3):"))
+
+    pizza_size = ""
+    if size == 1:
+        pizza_size = "Small cheese pizza"
+    elif size == 2:
+        pizza_size = "Medium cheese pizza"
+    elif size == 3:
+        pizza_size = "Large cheese pizza"
+    else:
+        print("ERROR selection must be 1, 2, or 3")
+    if size >= 1 and size <= 3:
+        print("\nChoose your toppings. Toppings cost $1.50 each.\n")
+        pepperoni = bool(int(input("Would you like pepperoni? (1 for yes, 0 for no): ")))
+        sausage = bool(int(input("Would you like sausage? (1 for yes, 0 for no): ")))
+        olives = bool(int(input("Would you like olives? (1 for yes, 0 for no): ")))
+        toppings = 0
+        if pepperoni:
+            toppings = toppings + 1
+        if sausage:
+            toppings = toppings + 1
+        if olives:
+            toppings = toppings + 1
+        quantity = int(input("\nHow many pizzas would you like?: "))
+        pizza_cost = total(size, toppings, quantity)
+        print("\nThank you for your order!")
+        print(f"\n{quantity} {pizza_size} with {toppings} toppings")
+        print(f"\nYour order total is:  ${pizza_cost: .2f}")
+
+if __name__ == "__main__":
+    main()
+
