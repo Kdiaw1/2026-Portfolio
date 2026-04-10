@@ -1,0 +1,26 @@
+package Week_6;
+import java.util.Scanner;
+public class Discussion {
+
+	public static void main(String[] args) {
+		// calculate employee pay
+		 Scanner input = new Scanner(System.in);
+		 System.out.print("hours worked: ");
+	        double hoursWorked = input.nextDouble();
+	        System.out.print("Rate of pay: ");
+	        double rateOfPay = input.nextDouble();
+	        double grossPay = (hoursWorked * rateOfPay);
+	        System.out.print("Employee 1 has a gross income of $" + grossPay);
+	        
+	        // employee 2
+			System.out.print("\nhours worked: ");
+		        double hoursWorked_2 = input.nextDouble();
+		        System.out.print("Rate of pay: ");
+		        double rateOfPay_2 = input.nextDouble();
+		        double grossPay_2 = (hoursWorked_2 * rateOfPay_2);
+		        System.out.print("Employee 2 has a gross income of $" + grossPay_2);
+
+	}
+
+}
+
