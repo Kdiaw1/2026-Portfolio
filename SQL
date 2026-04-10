@@ -1,0 +1,20 @@
+CREATE TABLE customer_movie (customer_ID varchar(225), customer_name varchar(225), movie_ID varchar(225), movie_name varchar(225), date_rented DATE, due_date DATE, movies_rented int, fees_charged int);
+commit;
+
+
+
+INSERT INTO customer_movie (customer_ID, customer_name, movie_ID, movie_name, date_rented , due_date , movies_rented, fees_charged)
+VALUES ('842930517','Jane Doe', '31057496',  'The Odyssey', date '2025-03-21', date '2025-04-21','8', '0'); 
+
+
+INSERT INTO customer_movie (customer_ID, customer_name, movie_ID, movie_name, date_rented, due_date, movies_rented, fees_charged)
+VALUES ('12345678', 'John Smith', '21351242', ' Avengers', date '2025-08-16', date '2025-09-16', '2', '798');
+
+
+INSERT INTO customer_movie (customer_ID, customer_name, movie_ID, movie_name, date_rented, due_date, movies_rented, fees_charged)
+VALUES ('55544433', 'John Que', '9362722', 'Spider-Man: Across the Spider-Verse', date '2025-11-12', date '2025-12-12', '2', '399');
+
+
+INSERT INTO customer_movie (customer_ID, customer_name, movie_ID, movie_name, date_rented, due_date, movies_rented, fees_charged)
+VALUES ('76523107', 'Joe Blog', '15239678', 'Dune: Part Two', date '2026-01-16', date '2026-02-16',  '5', '399');
+commit;
